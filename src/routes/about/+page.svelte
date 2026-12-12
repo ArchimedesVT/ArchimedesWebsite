@@ -7,9 +7,9 @@
 		{ role: 'CO-VP', name: 'Alexis Hamilton', image: '' },
 		{ role: 'CO-VP', name: 'Micah Wissman', image: '' },
 		{ role: 'Secretary', name: 'Sophie Atkisson', image: '' },
-		{ role: 'External Treasurer', name: 'Kevin Xu', image: '' },
-		{ role: 'Internal Treasurer', name: 'Helen Brown', image: '' },
-		{ role: 'Recruitment/Publicity', name: 'Bella Guereca', image: '' },
+		{ role: 'External Treasurer', name: 'Colin Gwon', image: '' },
+		{ role: 'Internal Treasurer', name: 'Alena Arnold', image: '' },
+		{ role: 'Recruitment/Publicity', name: 'Will Draper', image: '' },
 		{ role: 'Webmaster', name: 'Owen Stuckman', image: '' }
 	];
 </script>
