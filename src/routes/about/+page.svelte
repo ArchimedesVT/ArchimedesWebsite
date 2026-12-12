@@ -6,7 +6,7 @@
 		{ role: 'President', name: 'Evan Miller', image: '' },
 		{ role: 'CO-VP', name: 'Alexis Hamilton', image: '' },
 		{ role: 'CO-VP', name: 'Micah Wissman', image: '' },
-		{ role: 'Secretary', name: 'Sophie Atkisson', image: '' },
+		{ role: 'Secretary', name: 'Vamsi Guttikonda', image: '' },
 		{ role: 'External Treasurer', name: 'Colin Gwon', image: '' },
 		{ role: 'Internal Treasurer', name: 'Alena Arnold', image: '' },
 		{ role: 'Recruitment/Publicity', name: 'Will Draper', image: '' },
