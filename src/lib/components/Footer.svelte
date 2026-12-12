@@ -25,8 +25,8 @@
       <div class="footer__col">
         <h4>Follow Us</h4>
         <div class="social">
-          <a href="https://www.instagram.com/archimedes.vt/?hl=en" aria-label="Instagram">Instagram</a>
-          <a href="linkedin.com/company/archimedesvt/" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://www.instagram.com/archimedes.vt/?hl=en" aria-label="Instagram" target="_blank">Instagram</a>
+          <a href="https://www.linkedin.com/company/archimedesvt/posts/" aria-label="LinkedIn" target="_blank">LinkedIn</a>
         </div>
       </div>
     </div>
