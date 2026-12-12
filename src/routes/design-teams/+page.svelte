@@ -40,51 +40,61 @@
 			linkText: 'resna.org',
 			people: [
 				{
-					name: 'Abby Sobal',
-					photo: '/members/abby-sobal.webp',
-					bio: "I plan to major in mechanical engineering and am a member of Baja SAE, Astrobotics, and the Society of Hispanic Professional Engineers. I'm from Chilhowie, a one stoplight town in Southwest Virginia."
+					name: 'Emily Guardiola',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Madison Kim',
-					photo: '/members/madison-kim.webp',
-					bio: "Hi! My name is Madison and I am a Freshman planning to major in Mechanical Engineering. I am on Team Juvo and I work mostly on research and hardware. Outside of academics, I like playing volleyball and baking."
+					name: 'Matthew Flinn',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Sabina Borjes',
-					photo: '/members/sabina-borjes.webp',
-					bio: "Hi! I'm Sabina and I am a freshman majoring in Industrial Design and minoring in Human Computer Interaction. I love all things pink, sparkly, and cute!"
+					name: 'Aryan Khanal',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Prehaan Parikh',
-					photo: '/members/prehaan-parikh.webp',
-					bio: "I'm an Industrial and Systems Engineering student passionate about creating meaningful impact through innovation, data-driven problem-solving, and social responsibility."
+					name: 'Delaney Feury',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Will Draper',
-					photo: '/members/will-draper.webp',
-					bio: "Hi! My name is Will, and I am a Mechanical Engineering student at Virginia Tech on Team Juvo. In my free time, I enjoy playing sports such as football and basketball."
+					name: 'Jadon Yonas',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Ansh Khatiwada',
-					photo: '/members/ansh-khatiwada.webp',
-					bio: "Hello everyone, my name is Ansh and I am a Computer Engineering major here at Virginia Tech. I am mainly responsible for the programming aspect of our project."
+					name: 'Lena Chen',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Avril Yelland',
-					photo: '/members/avril-yelland.webp',
-					bio: "Hi I'm Avril and I am a freshman mechanical engineering major. I'm passionate about accessibility and how engineering can give that to people."
+					name: 'Nhi Nguyen',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Zach Bezanson',
+					photo: '',
+					bio: ""
 				}
 			],
 			advisors: [
 				{
-					name: 'Alexis Hamilton',
+					name: 'Prehaan Parikh',
 					photo: '',
-					bio: "I am a sophomore in mechanical engineering, originally from Middletown, Delaware, and one of the advisors for the Juvo sub-team."
+					bio: "I'm an Industrial and Systems Engineering student passionate about creating meaningful impact through innovation, data-driven problem-solving, and social responsibility."
 				},
 				{
-					name: 'Dianne Barahona Bonilla',
+					name: 'Madison Kim',
 					photo: '',
-					bio: "Dianne is a former member of JUVO, now serving as Advisor. She is a Mechanical Engineering major with a concentration in Robotics & Mechatronics."
+					bio: "Hi! My name is Madison and I am a Sophomore majoring in Mechanical Engineering. I was on Team Juvo and I worked mostly on research and hardware. Outside of academics, I like playing volleyball and baking."
+				},
+				{
+					name: 'Sabina Borjes',
+					photo: '',
+					bio: "Hi! I'm Sabina and I am a sophomore majoring in Business Information Technolgy and minoring in Human Computer Interaction and Industrial Design. I love all things pink, sparkly, and cute!"
 				}
 			]
 		},
@@ -102,60 +112,57 @@
 			linkText: 'nasa.gov',
 			people: [
 				{
-					name: 'Natalie Chapman',
-					photo: '/members/natalie-chapman.webp',
-					photoPos: 'center 40%',
-					bio: "I'm a freshman studying aerospace engineering from Pittsburgh, Pennsylvania. In addition to school I love to read and play music."
+					name: 'Benjamin Gonzalez-Torres',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Alena Arnold',
-					photo: '/members/alena-arnold.webp',
-					bio: "Hi! I'm Alena! I'm a chemical engineering major on team Astra. I enjoy playing tennis!"
+					name: 'Edarys Perez',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Vamsi Sri Sai Guttikonda',
-					photo: '/members/vamsi-guttikonda.webp',
-					photoPos: 'center 20%',
-					bio: "Hello I'm Vamsi, I'm majoring in mechanical engineering and I'm a member of team Astra. I love to cook, lift, and listen to music in my free time."
+					name: 'Dylan Kolomer',
+					photo: '',
+					photoPos: '',
+					bio: ""
 				},
 				{
-					name: 'Aarya Gupta',
-					photo: '/members/aarya-gupta.webp',
-					bio: "Aarya is a Computer Engineering major who loves all things space. She can usually be spotted at Chipotle."
+					name: 'Ellie Kwon',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Spencer Matijak',
-					photo: '/members/spencer-matijak.webp',
-					photoPos: 'center 40%',
-					bio: "Hello everyone, my name is Spencer and I am a first year electrical engineering student who hopes to one day work in microelectronics design."
+					name: 'Rahul Premanand',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Logan Pepin',
-					photo: '/members/logan-pepin.webp',
-					photoPos: 'center 40%',
-					bio: "Hello, my name is Logan and I am on team ASTRA. I am a freshman here at Tech studying Mechanical engineering and applied music."
+					name: 'Sophia Odhomi',//unverfied last name
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Adam Younis',
-					photo: '/members/adam-younis.webp',
-					bio: "My name is Adam Younis, I like climbing, cooking and problem solving and I'm part of Archimedes' team Astra."
+					name: 'Will Griffin',
+					photo: '',
+					bio: ""
 				}
 			],
 			advisors: [
 				{
-					name: 'Faith Pursley',
+					name: 'Adam Younis',
 					photo: '',
-					bio: "Hi! My name is Faith and I'm a sophomore studying Aerospace Engineering from Arizona. I was on the team last year as Project Manager."
+					bio: "Hi! My name is Adam Younis, I like climbing, cooking, and problem solving."
 				},
 				{
-					name: 'Evan Miller',
+					name: 'Aarya Gupta',
 					photo: '',
-					bio: "I am a sophomore Physics and Applied Math Major with a minor in nuclear engineering. In my free time I play music and stay active in sports and fitness."
+					bio: "Aarya is a Computer Engineering major who loves all things space. She can usually be spotted at Chipotle."
 				},
 				{
-					name: 'Aditeya Banerjee',
+					name: 'Natalie Chapman',
 					photo: '',
-					bio: "Aditeya is a sophomore in Mechanical Engineering and was part of Team Astra during his freshman year as Team Lead."
+					bio: "I'm a sophomore studying aerospace engineering from Pittsburgh, Pennsylvania. In addition to school I love to read and play music."
 				}
 			]
 		},
@@ -173,51 +180,61 @@
 			linkText: 'microsoft.com',
 			people: [
 				{
-					name: 'James Chandler Mercer',
-					photo: '/members/james-chandler.webp',
-					bio: "Hey, I'm Chandler Mercer, I'm on the Infinitum team and have been programming web applications since I was 15."
-				},
-				{
-					name: 'Rhea Parekh',
-					photo: '/members/rhea.webp',
-					bio: "My name is Rhea Parekh and I am an ECE major at Tech! I love circuit-based hardware systems and building clean, user-friendly interfaces."
-				},
-				{
-					name: 'Nicolas Parong',
-					photo: '/members/nico.webp',
-					bio: "I'm a Computer Engineering major who's very proud of his Filipino culture. Learning is truly a journey, and I'm glad to be in good company."
-				},
-				{
-					name: 'Aleysa Marie Sweeney',
-					photo: '/members/aleysa.webp',
-					bio: "Freshman General Engineering major, planning to major in CS. I love doing nails and my own piercings!"
-				},
-				{
-					name: 'Nira Marri',
-					photo: '/members/nira.webp',
-					bio: "Hi, I'm a freshman majoring in CS. I'm interested in programming, machine learning, and AI."
-				},
-				{
-					name: 'Nikhita Kuninti',
+					name: 'Blake Berwanger',
 					photo: '',
-					bio: "I am a freshman majoring in computer science. I love math and coding. I also love dancing and cooking."
+					bio: ""
+				},
+				{
+					name: 'Brandon Berwanger',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Alex Zhao',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Dindu Chukwumaeze',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Kathy Nguyen',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Pramita Upadhyay',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Shrey Agarwal',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Naomika Aithani',
+					photo: '',
+					bio: ""
 				}
 			],
 			advisors: [
 				{
-					name: 'Riva Jain',
+					name: 'Chandler Mercer',
 					photo: '',
-					bio: "Riva is one of the three 25-26 Infinitum advisors, focused primarily on machine learning work. She's a Computer Science major."
+					bio: "Hi I'm Chandler, I'm a Computer Science student who cares about building web focused mobile products"
 				},
 				{
-					name: 'Ameen Harandi',
+					name: 'Rhea Parekh',
 					photo: '',
-					bio: "Hi I'm Ameen, I'm a Computer Science student at Virginia Tech and I love to make products and small projects."
+					bio: "My name is Rhea Parekh and I am an ECE major at Tech! I love circuit-based hardware systems and building clean, user-friendly interfaces."
 				},
 				{
-					name: 'Samhita Gupta',
+					name: 'Nicolas Parong',
 					photo: '',
-					bio: "I'm Samhita Gupta, a sophomore majoring in computer science and minoring in cybersecurity."
+					bio: "I'm a Computer Engineering major who's very proud of his Filipino culture. Learning is truly a journey, and I'm glad to be in good company."//why this lowkey sound like Linkedin larp "Learning is truely a journey", Nico if you are reading this I'm just joking
 				}
 			]
 		},
@@ -228,58 +245,73 @@
 			competition: 'ASME Student Design Competition',
 			description:
 				"Founded in 2024, Terra provides students with the opportunity to design, build, drive, and compete a robot based on the season's game manual and rules. Terra is Archimedes' newest team, and strives to create a welcoming introduction to collegiate robotics!",
-			members: '8',
+			members: '9',
 			duration: '8 months',
 			travel: 'Covered travel',
 			link: 'https://efests.asme.org/competitions/student-design-competition-(sdc)',
 			linkText: 'asme.org',
 			people: [
 				{
-					name: 'Andrew Friedman',
-					photo: '/members/andrew-friedman.webp',
-					bio: "I have a passion for all things engineering and especially robotics. I like to spend my spare time playing video games or guitar."
+					name: 'Kevin Chen',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Dhruv Hassani',
-					photo: '/members/dhruv-hassani.webp',
-					bio: "I'm a freshman studying Electrical and Computer Engineering at Virginia Tech, originally from Phoenix, Arizona."
+					name: 'Stella Xue',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Colin Gwon',
-					photo: '/members/colin-gwon.webp',
-					bio: "I'm a freshman at Virginia Tech majoring in ECE. I can be entertained with a good math problem and I am a big Pokémon fan."
+					name: 'Taylor Medina',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Kaeli Berry',
-					photo: '/members/kaeli-berry.webp',
-					bio: "Hi! I'm Kaeli Berry, majoring in Mechanical Engineering and minoring in Industrial Design and Applied Voice. I love music and visual art."
+					name: 'Liam Smith',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Parker Colasurdo',
-					photo: '/members/parker-colasurdo.webp',
-					bio: "I am a freshman majoring in Mechanical Engineering. My two favorite hobbies are video games and running."
+					name: 'Victoria Shittu',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Kayla Scott',
-					photo: '/members/kayla-scott.webp',
-					bio: "I'm a freshman mechanical engineering major with an interest in automotive engineering. I love baking, cubing, and F1!"
+					name: 'Jiho Oh',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Anna Suh',
-					photo: '/members/anna-suh.webp',
-					bio: "Hello! I am a freshman majoring in Computer Engineering and I am interested in Chip-Scale Integration. I like to hike, play games, and do art."
+					name: 'Cassidy Phillips',
+					photo: '',
+					bio: ""
 				},
 				{
-					name: 'Kai Bald',
-					photo: '/members/kai-bald.webp',
-					bio: "I am a freshman electrical engineering major on Terra. I am interested in studying robotics and control systems."
+					name: 'Vinay Prasath',
+					photo: '',
+					bio: ""
+				},
+				{
+					name: 'Vlad Kosolapov',
+					photo: '',
+					bio: ""
 				}
 			],
 			advisors: [
 				{
-					name: 'Gideon Lovern',
+					name: 'Andrew Friedman',
 					photo: '',
-					bio: "I'm a second year Electrical Engineering major and an advisor for Team Terra. I enjoy playing guitar, working out, hiking, and playing disc golf."
+					bio: "I have a passion for all things engineering and especially robotics. I like to spend my spare time playing video games or guitar."
+				},
+				{
+					name: 'Kaeli Berry',
+					photo: '',
+					bio: "Hi! I'm Kaeli Berry, majoring in Mechanical Engineering and minoring in Industrial Design and Applied Voice. I love music and visual art."
+				},
+				{
+					name: 'Anna Suh',
+					photo: '',
+					bio: "Hello! I am a sophomore majoring in Computer Engineering and I am interested in Chip-Scale Integration. I like to hike, play games, and do art."
 				}
 			]
 		}
