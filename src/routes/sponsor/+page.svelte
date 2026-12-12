@@ -67,8 +67,12 @@
 
 				<div class="sponsors-grid">
 					<!-- Placeholder for sponsor logos --> 
-					<img src="/mis.webp" alt="mis" class="sponsor-picture" />
-					<img src="/sec.webp" alt="sec" class="sponsor-picture" />
+					 <div class="sponser-grid-container">
+						<img src="/mis.webp" alt="mis" class="sponsor-picture" />
+					 </div>
+					 <div class="sponser-grid-container">
+						<img src="/sec.webp" alt="sec" class="sponsor-picture" />
+					 </div>
 				</div>
 			</div>
 
@@ -143,6 +147,16 @@
 		gap: 2rem;
 	}
 
+	/*Used to align images center*/
+	.sponser-grid-container{
+		width: 100%;
+		padding: 0px;
+		margin: 0px;
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		align-items: center;
+	}
 	.contact-section {
 		background: rgba(255, 255, 255, 0.05);
 		border: 1px solid rgba(255, 255, 255, 0.1);
