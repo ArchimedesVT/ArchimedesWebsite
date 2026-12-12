@@ -1,4 +1,6 @@
+<!--small commit-->
 <script>
+
 	import Hero from '$lib/components/Hero.svelte';
 
 	const officers = [
