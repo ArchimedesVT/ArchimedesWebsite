@@ -1,11 +1,11 @@
-<!--small commit-->
 <script>
 
 	import Hero from '$lib/components/Hero.svelte';
 
 	const officers = [
-		{ role: 'President', name: 'Nidhi Gangadharan', image: '' },
-		{ role: 'VP', name: 'Indu Sanil', image: '' },
+		{ role: 'President', name: 'Evan Miller', image: '' },
+		{ role: 'CO-VP', name: 'Alexis Hamilton', image: '' },
+		{ role: 'CO-VP', name: 'Micah Wissman', image: '' },
 		{ role: 'Secretary', name: 'Sophie Atkisson', image: '' },
 		{ role: 'External Treasurer', name: 'Kevin Xu', image: '' },
 		{ role: 'Internal Treasurer', name: 'Helen Brown', image: '' },
